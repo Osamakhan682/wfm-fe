@@ -19,7 +19,13 @@
       }
     ],
     "paths": {
-      "@/*": ["./*"]
+      "@/*": ["./*"],
+      "@lib/*": ["./app/lib/*"],
+      "@hooks/*": ["./app/hooks/*"],
+      "@utils/*": ["./app/utils/*"],
+      "@store/*": ["./app/store/*"],
+      "@ts-types/*": ["./app/ts-types/*"],
+      "@repositories/*": ["./app/repositories/*"]
     }
   },
   "include": [
